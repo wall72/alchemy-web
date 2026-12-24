@@ -1,0 +1,15 @@
+{
+  "description": "Alchemy - match rune tiles by colour or shape and fill the board",
+  "devDependencies": {
+    "@playwright/test": "^1.63.0"
+  },
+  "license": "MIT",
+  "name": "alchemy-web",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "test": "node --test",
+    "test:e2e": "playwright test"
+  },
+  "version": "1.0.0"
+}
